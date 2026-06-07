@@ -1,0 +1,5 @@
+/* Cloudflare Pages _redirects file */
+/* This handles SPA routing - all routes go to index.html */
+/* /old-path  /new-path  301 */
+
+/*    /index.html   200
